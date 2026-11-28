@@ -1,0 +1,5 @@
+{
+  "name": "glass-themes",
+  "owner": { "name": "quangdao1234" },
+  "plugins": [{ "name": "glass-themes", "source": "./" }]
+}
